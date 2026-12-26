@@ -1,6 +1,6 @@
 import os
 
-sentence = "2026 checked into my life for one night, stayed 365, ate the leftovers with my name on them, killed the basil, then left me two stars for the vibes."
+sentence = "2026 put me on a 90-day improvement plan for napping through alarms, then extended it 275 days when my manager — me, before coffee — kept approving my excuses."
 
 def main():
     assert "\n" not in sentence and "\r" not in sentence, "sentence must be one line"
